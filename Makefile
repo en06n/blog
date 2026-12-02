@@ -9,7 +9,7 @@ build:
 .PHONY: install
 install:
 	bundle install
-	npm install
+	npm ci
 
 .PHONY: update
 update: update-bundle update-npm
