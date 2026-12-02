@@ -27,6 +27,15 @@ jobs:
           ruby-version: '3.3'
           bundler-cache: true
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install npm dependencies
+        run: npm ci
+
       - name: Build Jekyll site
         run: bundle exec jekyll build
 
