@@ -25,6 +25,7 @@ exclude:
   - Dangerfile
   - LICENSE
   - README.md
+  - docs/
   - assets/
   - package.json
   - package-lock.json
